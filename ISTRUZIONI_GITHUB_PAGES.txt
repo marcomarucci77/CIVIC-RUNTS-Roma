@@ -1,0 +1,11 @@
+PUBBLICAZIONE MAPPA RUNTS ROMA NELL'ORGANIZZAZIONE CNR
+
+1) Accedi a https://github.com/consiglionazionaledellericerche con un account che abbia i permessi necessari. In caso contrario, chiedi a un amministratore CNR di creare il repository e abilitare GitHub Pages.
+2) Crea un repository pubblico con nome suggerito: runts-roma.
+3) Apri il repository > Add file > Upload files. ESTRAI QUESTO ZIP e carica i file (index.html, .nojekyll, README.md, ISTRUZIONI_GITHUB_PAGES.txt) nella radice del repository; fai Commit changes. NON caricare il file ZIP come se fosse il sito.
+4) Vai a Settings > Pages > Build and deployment. In Source seleziona Deploy from a branch; Branch: main; Folder: /(root); Save.
+5) Controlla l'URL indicato in Settings > Pages. Se il repository e' runts-roma, l'indirizzo previsto e' https://consiglionazionaledellericerche.github.io/runts-roma/ . Funziona solo DOPO la pubblicazione e se l'organizzazione consente GitHub Pages.
+6) Apri l'URL in una finestra anonima e verifica fondo stradale, filtri APS/ODV e ricerca.
+7) Per aggiornare la mappa, sostituisci index.html nello stesso repository e fai commit. Non serve modificare l'URL.
+
+NOTA: la mappa contiene 7.301 enti; 7.298 con coordinate, 360 dubbi, 3 mancanti. Il fondo cartografico usa server online e richiede Internet. Il sito pubblicato e' accessibile pubblicamente. Non sono incluse chiavi API.
